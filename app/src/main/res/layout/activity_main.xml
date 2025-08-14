@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <EditText
+        android:id="@+id/otp1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minWidth="48dp"
+        android:minHeight="48dp"
+        android:hint="1"
+        android:inputType="numberPassword"
+        android:maxLength="1"
+        android:gravity="center"
+        android:layout_marginEnd="4dp"/>
+
+    <EditText
+        android:id="@+id/otp2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minWidth="48dp"
+        android:minHeight="48dp"
+        android:hint="2"
+        android:inputType="numberPassword"
+        android:maxLength="1"
+        android:gravity="center"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp"/>
+
+    <EditText
+        android:id="@+id/otp3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minWidth="48dp"
+        android:minHeight="48dp"
+        android:hint="3"
+        android:inputType="numberPassword"
+        android:maxLength="1"
+        android:gravity="center"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp"/>
+
+    <EditText
+        android:id="@+id/otp4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minWidth="48dp"
+        android:minHeight="48dp"
+        android:hint="4"
+        android:inputType="numberPassword"
+        android:maxLength="1"
+        android:gravity="center"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp"/>
+
+    <EditText
+        android:id="@+id/otp5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minWidth="48dp"
+        android:minHeight="48dp"
+        android:hint="5"
+        android:inputType="numberPassword"
+        android:maxLength="1"
+        android:gravity="center"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp"/>
+
+    <EditText
+        android:id="@+id/otp6"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minWidth="48dp"
+        android:minHeight="48dp"
+        android:hint="6"
+        android:inputType="numberPassword"
+        android:maxLength="1"
+        android:gravity="center"
+        android:layout_marginStart="4dp"/>
+
+</LinearLayout>
